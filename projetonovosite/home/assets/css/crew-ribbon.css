@@ -1,0 +1,32 @@
+/* Faixa rolante do becrew.com.br (#wp-block-ribbon-marquee), copiada regra a regra do site
+   publicado (main.css + crew.css), na versão branca. Escopo no id para não vazar. */
+#wp-block-ribbon-marquee{--tw-backdrop-blur:blur(12px);--tft-marquee-speed:60s;--tft-ease:cubic-bezier(0.22,1,0.36,1);--tft-accent:#0a0a0a;
+  color:#0a0a0a;font-family:"Plus Jakarta Sans",sans-serif;font-size:16px;line-height:1.6}
+#wp-block-ribbon-marquee :where(*){all:revert}
+#wp-block-ribbon-marquee *, #wp-block-ribbon-marquee ::before, #wp-block-ribbon-marquee ::after{box-sizing:border-box}
+#wp-block-ribbon-marquee svg{max-width:100%}
+
+.tft-ribbon-plus{position:relative;z-index:10;overflow:hidden!important;background:#fff;border-color:rgba(10,10,10,.1);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+#wp-block-ribbon-marquee .tft-ribbon-plus__scan{position:absolute;left:-100%;top:0;width:30%;height:100%;background:linear-gradient(90deg,transparent,rgba(10,10,10,.08),transparent);animation:10s linear 0s infinite normal none running tftRibbonScanPlus;pointer-events:none;z-index:1}
+#wp-block-ribbon-marquee .tft-ribbon-plus__meta-wrap{position:absolute;top:15px;display:flex;align-items:center;gap:1.5rem;pointer-events:none;opacity:.15;z-index:5}
+#wp-block-ribbon-marquee .tft-ribbon-plus__meta-wrap--left{left:40px}
+#wp-block-ribbon-marquee .tft-ribbon-plus__meta-wrap--right{right:40px;text-align:right;justify-content:flex-end}
+#wp-block-ribbon-marquee .tft-meta-item{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:8px;letter-spacing:.5em;text-transform:uppercase}
+#wp-block-ribbon-marquee .tft-meta-pill{padding:1px 6px;border:1px solid rgba(10,10,10,.2);border-radius:4px;font-family:ui-monospace,monospace;font-size:7px;font-weight:700}
+#wp-block-ribbon-marquee .tft-marquee-elite{width:100%;overflow:hidden;padding:clamp(1rem,3vw,2rem) 0}
+#wp-block-ribbon-marquee .tft-marquee-elite__inner{display:flex;width:max-content;animation:tftMarqueePlus var(--tft-marquee-speed) linear infinite;will-change:transform}
+#wp-block-ribbon-marquee .tft-marquee-elite__group{display:flex;align-items:center;gap:clamp(2.5rem,6vw,8rem);padding-right:clamp(2.5rem,6vw,8rem)}
+#wp-block-ribbon-marquee .tft-marquee-elite__word{font-family:"Space Grotesk",sans-serif;font-size:clamp(3rem,10vw,10rem);font-weight:900;text-transform:uppercase;letter-spacing:-.06em;color:#0a0a0a;transition:color .4s var(--tft-ease),transform .4s var(--tft-ease);line-height:1;white-space:nowrap}
+#wp-block-ribbon-marquee .tft-marquee-elite__word--serif{font-family:"Space Grotesk",serif;font-style:italic;font-weight:300;letter-spacing:-.02em}
+#wp-block-ribbon-marquee .tft-marquee-elite__word--outline{-webkit-text-stroke:1.5px rgba(10,10,10,.15);color:transparent}
+#wp-block-ribbon-marquee .tft-marquee-elite__word:hover{color:var(--tft-accent);transform:scale(1.02)}
+#wp-block-ribbon-marquee .tft-marquee-elite__word--outline:hover{-webkit-text-stroke-color:var(--tft-accent)}
+#wp-block-ribbon-marquee .tft-marquee-elite__icon{width:clamp(24px,5vw,60px);height:clamp(24px,5vw,60px);flex:none;color:var(--tft-accent);opacity:.4;transition:opacity .4s,transform .8s}
+#wp-block-ribbon-marquee .tft-marquee-elite__group:hover .tft-marquee-elite__icon{opacity:1;transform:rotate(180deg)}
+@media (max-width:768px){
+  #wp-block-ribbon-marquee .tft-ribbon-plus__meta-wrap{display:none}
+  #wp-block-ribbon-marquee .tft-marquee-elite{padding:2rem 0}
+}
+@keyframes tftRibbonScanPlus{0%{transform:translateX(-100%)}100%{transform:translateX(400%)}}
+@keyframes tftMarqueePlus{0%{transform:translateX(0)}100%{transform:translateX(-33.3333%)}}
+@media (prefers-reduced-motion:reduce){#wp-block-ribbon-marquee .tft-marquee-elite__inner,#wp-block-ribbon-marquee .tft-ribbon-plus__scan{animation:none}}

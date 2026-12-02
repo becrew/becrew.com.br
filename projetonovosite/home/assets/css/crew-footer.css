@@ -1,0 +1,77 @@
+/* Rodapé do becrew.com.br, copiado regra a regra do site publicado (main.css + crew.css),
+   na versão branca. Escopo .tft-vanguard-footer para não vazar para o resto da página. */
+.tft-vanguard-footer{
+  --tft-ease:cubic-bezier(0.22, 1, 0.36, 1);
+  --font-display:'Space Grotesk', sans-serif;
+  --font-body:'Plus Jakarta Sans', sans-serif;
+  --tft-font-display:"Space Grotesk", Inter, "Segoe UI", Arial, sans-serif;
+  color:#0a0a0a; font-family:"Plus Jakarta Sans", sans-serif; font-size:16px; line-height:1.6; letter-spacing:normal;
+  --tw-translate-x:0; --tw-translate-y:0; --tw-rotate:0; --tw-skew-x:0; --tw-skew-y:0; --tw-scale-x:1; --tw-scale-y:1;
+}
+/* O site original não tem reset: dentro do rodapé, volta tudo ao padrão do navegador
+   (desfaz o reset da nova home) antes de aplicar as regras do tema. */
+.tft-vanguard-footer :where(*){all:revert}
+.tft-vanguard-footer *, .tft-vanguard-footer ::before, .tft-vanguard-footer ::after{box-sizing:border-box;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1}
+.tft-vanguard-footer img, .tft-vanguard-footer svg{max-width:100%}
+.tft-vanguard-footer a{color:inherit;text-decoration:none}
+.tft-vanguard-footer a:hover, .tft-vanguard-footer a:focus{color:inherit}
+
+/* Utilitários usados no rodapé */
+.tft-vanguard-footer .mb-10{margin-bottom:2.5rem}
+.tft-vanguard-footer .mb-8{margin-bottom:2rem}
+.tft-vanguard-footer .h-12{height:3rem}
+.tft-vanguard-footer .w-auto{width:auto}
+.tft-vanguard-footer .max-w-xs{max-width:20rem}
+.tft-vanguard-footer .font-body{font-family:"Plus Jakarta Sans", sans-serif}
+.tft-vanguard-footer .text-\[10px\]{font-size:10px}
+.tft-vanguard-footer .text-sm{font-size:.875rem;line-height:1.25rem}
+.tft-vanguard-footer .text-xs{font-size:.75rem;line-height:1rem}
+.tft-vanguard-footer .font-bold{font-weight:700}
+.tft-vanguard-footer .uppercase{text-transform:uppercase}
+.tft-vanguard-footer .italic{font-style:italic}
+.tft-vanguard-footer .leading-relaxed{line-height:1.625}
+.tft-vanguard-footer .tracking-\[0\.4em\]{letter-spacing:.4em}
+.tft-vanguard-footer .text-white\/30{color:rgba(10,10,10,.3)}
+.tft-vanguard-footer .text-white\/40{color:rgba(10,10,10,.4)}
+.tft-vanguard-footer .opacity-80{opacity:.8}
+.tft-vanguard-footer .hover\:opacity-100:hover{opacity:1}
+.tft-vanguard-footer .transition-opacity{transition-property:opacity;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+.tft-vanguard-footer .transition-transform{transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}
+.tft-vanguard-footer .group:hover .group-hover\:-translate-y-1{transform:translateY(-.25rem)}
+
+/* Rodapé */
+.tft-vanguard-footer{background:transparent;padding:0 0 4rem;position:relative;overflow:hidden;z-index:10;border-top:0}
+.tft-vanguard-footer .tft-footer-main-grid{padding:8rem 8% 5rem;display:grid;grid-template-columns:2.2fr 1fr 1fr 1.8fr;gap:5rem}
+@media (max-width:1024px){.tft-vanguard-footer .tft-footer-main-grid{grid-template-columns:1.5fr 1fr;gap:3rem}}
+@media (max-width:768px){.tft-vanguard-footer .tft-footer-main-grid{grid-template-columns:1fr;gap:4rem}}
+.tft-vanguard-footer .tft-footer-column img{filter:none!important;opacity:1!important}
+.tft-vanguard-footer h3{font-family:var(--tft-font-display);border-bottom:1px solid rgba(10,10,10,.1);padding-bottom:1rem;margin-top:3rem}
+.tft-vanguard-footer .tft-footer-link{display:block;font-family:var(--font-display);font-size:clamp(1.4rem,2vw,1.8rem);color:rgba(10,10,10,.6);text-decoration:none;margin-bottom:1.25rem;transition:all .4s var(--tft-ease);position:relative;width:fit-content;overflow:hidden}
+.tft-vanguard-footer .tft-footer-link:hover{color:#0a0a0a;transform:translateX(8px)}
+.tft-vanguard-footer .tft-footer-link::after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:1px;background:#f3f3f3;transform:translateX(-101%);transition:transform .4s var(--tft-ease)}
+.tft-vanguard-footer .tft-footer-link:hover::after{transform:translateX(0)}
+.tft-vanguard-footer .tft-footer-socials{display:flex;flex-direction:column;gap:.75rem}
+.tft-vanguard-footer .tft-footer-newsletter{position:relative;display:flex;align-items:center}
+.tft-vanguard-footer .tft-footer-newsletter-input{width:100%;background:rgba(10,10,10,.03);border:1px solid rgba(10,10,10,.08);border-radius:4px;padding:1.25rem 4rem 1.25rem 1.5rem;font-family:var(--font-body);font-size:14px;transition:all .4s var(--tft-ease)}
+.tft-vanguard-footer .tft-footer-newsletter-input:focus{outline:none;background:rgba(10,10,10,.05);border-color:#0a0a0a}
+.tft-vanguard-footer .tft-footer-submit-btn{position:absolute;right:8px;width:42px;height:42px;display:flex;align-items:center;justify-content:center;background:#f3f3f3;color:#161616;border:none;border-radius:4px;cursor:pointer;transition:all .4s var(--tft-ease)}
+.tft-vanguard-footer .tft-footer-submit-btn:hover{background:#f3f3f3;transform:scale(1.05)}
+.tft-vanguard-footer .tft-footer-submit-btn svg{width:18px;height:18px}
+.tft-vanguard-footer .crew-hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important;pointer-events:none!important}
+.tft-vanguard-footer .crew-news-msg{margin:.9rem 0 0;font:500 12px/1.5 var(--font-body);color:rgba(10,10,10,.7)}
+.tft-vanguard-footer .crew-news-msg[data-status="invalid"], .tft-vanguard-footer .crew-news-msg[data-status="error"]{color:rgba(10,10,10,.55);font-style:italic}
+.tft-vanguard-footer .tft-footer-bottom{padding:3rem 8%;border-top:1px solid rgba(10,10,10,.05);display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.tft-vanguard-footer .tft-copyright{font-family:var(--font-body);font-size:9px;text-transform:uppercase;letter-spacing:.3em;color:rgba(10,10,10,.15)}
+.tft-vanguard-footer .tft-back-to-top{width:65px!important;height:65px!important;aspect-ratio:1/1!important;flex-shrink:0!important;display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important;border:1px solid rgba(10,10,10,.1);border-radius:50%;transition:all .5s var(--tft-ease);background:transparent;backdrop-filter:blur(5px);cursor:pointer;overflow:hidden;line-height:0}
+.tft-vanguard-footer .tft-back-to-top:hover{background:#f3f3f3;border-color:#fff;color:#161616;transform:rotate(360deg) scale(1.1)}
+.tft-vanguard-footer .tft-back-to-top svg{display:block;width:22px;height:22px;flex:0 0 22px;transition:transform .35s}
+.tft-vanguard-footer .tft-back-to-top:hover svg{transform:translateY(-2px)}
+
+/* Seletor de idioma */
+.tft-vanguard-footer .crew-lang{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;border:1px solid;font-family:var(--font-body)}
+.tft-vanguard-footer .crew-lang__btn{appearance:none;border:0;background:transparent;color:inherit;font:700 10px/1 var(--font-body);letter-spacing:.12em;padding:7px 9px;border-radius:999px;cursor:pointer;opacity:.5;transition:opacity .25s,background-color .25s,color .25s}
+.tft-vanguard-footer .crew-lang__btn:hover{opacity:1}
+.tft-vanguard-footer .crew-lang__btn.is-active{opacity:1;background:currentcolor;color:#0a0a0a}
+.tft-vanguard-footer .crew-lang__sep{display:none}
+.tft-vanguard-footer .crew-lang--footer{color:#0a0a0a;border-color:rgba(10,10,10,.15)}
+.tft-vanguard-footer .crew-lang--footer .crew-lang__btn.is-active{background:#f3f3f3;color:#0a0a0a}
