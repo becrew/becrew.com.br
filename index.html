@@ -771,6 +771,25 @@ input:focus,select:focus{border-color:#0a0a0a!important;outline:none}
           }
         }
         this.setState({ formError: false });
+        // Envia o lead para o Sant OS (sem atrasar a abertura do WhatsApp)
+        try {
+          const q = new URLSearchParams(location.search);
+          const lead = new URLSearchParams({
+            nome: d.get('nome') || '',
+            telefone: d.get('whatsapp') || '',
+            empresa: d.get('provedor') || '',
+            cidade: d.get('cidade') || '',
+            clientes: d.get('base') || '',
+            desafio: d.get('desafio') || '',
+            mensagem: 'Diagnóstico grátis. Maior problema: ' + (d.get('desafio') || '-'),
+            utm_source: q.get('utm_source') || 'Site BeCrew',
+            utm_medium: q.get('utm_medium') || '',
+            utm_campaign: q.get('utm_campaign') || '',
+            gclid: q.get('gclid') || '',
+            pagina: location.href
+          });
+          navigator.sendBeacon('https://www.sant-os.com/api/webhooks/leads/2fcba381487f4b1e803fbc7b93ac7b48', lead);
+        } catch (_) {}
         const enc = (k) => encodeURIComponent(String(d.get(k) || ''));
         const msg = 'Olá, Crew! Quero meu diagnóstico grátis.%0A%0A' +
           '*Nome:* ' + enc('nome') + '%0A' +
